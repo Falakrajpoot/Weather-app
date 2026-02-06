@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Weather X</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="app">
+    <!-- 🔍 Search Section -->
+    <section class="search-section">
+      <h1>🌤 Smart Weather X</h1>
+      <div class="search-box">
+        <input type="text" id="cityInput" placeholder="Enter city name..." />
+        <button id="getWeatherBtn">Get</button>
+        <button id="locBtn">📍</button>
+      </div>
+    </section>
+
+    <!-- 🌡 Current Weather Section -->
+    <section class="current-section" id="currentSection">
+      <div class="current-weather">
+        <img id="weatherIcon" class="weather-icon" src="" alt="icon" />
+        <div>
+          <h2 id="temp">--°C</h2>
+          <p id="desc">No data yet</p>
+        </div>
+      </div>
+      <div class="extra-details" id="extraDetails"></div>
+    </section>
+
+    <!-- 🔮 Forecast Section -->
+    <section class="forecast-section">
+      <h3>Next 3 Days Forecast</h3>
+      <div class="forecast" id="forecast"></div>
+    </section>
+  </div>
+
+  <footer>⚡ Smart Weather X — Made for I.T Quest</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
